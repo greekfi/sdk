@@ -35,9 +35,11 @@ export interface Chain {
   nativeCurrency: { name: string; symbol: string; decimals: number };
   explorer: string;
   rpc: {
-    /** Alchemy network name, e.g. "base-mainnet". */
-    alchemy: string;
-    /** Public RPCs tried after Alchemy. */
+    /** Alchemy network name, e.g. "base-mainnet". Omitted where the chain isn't on the Alchemy app. */
+    alchemy?: string;
+    /** dRPC network name, e.g. "hemi" (https://lb.drpc.live/<drpc>/<key>). Tried after Alchemy. */
+    drpc?: string;
+    /** Public RPCs tried after the keyed providers. */
     fallback: string[];
   };
   deployment: Deployment;
