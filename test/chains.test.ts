@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import { CHAINS, DEPLOYMENT_BLOCKS, rpcUrls } from "../src";
+import { CHAINS, DEPLOYMENT_BLOCKS, alchemyUrl, getChain, rpcUrls } from "../src";
 
 test("every token address is a valid, unique address on its chain", () => {
   for (const chain of CHAINS) {
@@ -18,6 +18,14 @@ test("Alchemy comes first when a key is given, then the public fallbacks", () =>
   const [base] = CHAINS;
   assert.deepEqual(rpcUrls(base), base.rpc.fallback);
   assert.deepEqual(rpcUrls(base, "k"), ["https://base-mainnet.g.alchemy.com/v2/k", ...base.rpc.fallback]);
+});
+
+test("Hemi skips Alchemy and uses dRPC when its key is given", () => {
+  const hemi = getChain(43111);
+  assert.equal(hemi.rpc.alchemy, undefined);
+  assert.deepEqual(rpcUrls(hemi, "a"), hemi.rpc.fallback);
+  assert.deepEqual(rpcUrls(hemi, "a", "d"), ["https://lb.drpc.live/hemi/d", ...hemi.rpc.fallback]);
+  assert.throws(() => alchemyUrl(hemi, "a"));
 });
 
 test("every registered deployment has a chain file, and every chain file is registered", () => {

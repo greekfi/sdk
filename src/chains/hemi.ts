@@ -8,7 +8,7 @@ export const hemi: Chain = {
   nativeCurrency: { name: "Ether", symbol: "ETH", decimals: 18 },
   explorer: "https://explorer.hemi.xyz",
   rpc: {
-    alchemy: "hemi-mainnet",
+    drpc: "hemi",
     fallback: ["https://hemi.drpc.org","https://rpc.hemi.network/rpc"],
   },
   deployment: { ...RELEASE, deploymentBlock: DEPLOYMENT_BLOCKS[43111] },
