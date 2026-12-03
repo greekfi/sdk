@@ -42,6 +42,13 @@
     "iconUrl": "https://metadata.coinbase.com/equity_icons/06d3c2cac2c89e3a8bc4b2fe40ff259f104b55244321dea400e44b22f215896b.png"
   },
   {
+    "address": "0xb20000000000000000000016e38fd364d271ba28",
+    "symbol": "ANTc",
+    "name": "Anthropic, PBC",
+    "decimals": 8,
+    "iconUrl": "https://metadata.coinbase.com/equity_icons/8ab0b05f5367f9125e4c94b1c792d6c31c784dddeb42a3fcbf93b242e8f8645d.png"
+  },
+  {
     "address": "0xb200000000000000000000b1a29cf17a1819288a",
     "symbol": "ASTSc",
     "name": "AST SpaceMobile, Inc.",
