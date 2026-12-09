@@ -19,6 +19,7 @@
   "scripts": {
     "build": "tsup",
     "prepack": "tsup",
+    "prepare": "tsup",
     "test": "tsx --test test/*.test.ts",
     "check-types": "tsc --noEmit",
     "generate:abi": "node scripts/generateAbi.mjs",
