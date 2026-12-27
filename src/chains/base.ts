@@ -28,6 +28,7 @@ export const base: Chain = {
     { symbol: "weETH", name: "ether.fi Wrapped", decimals: 18, kind: "other", address: "0x04C0599Ae5A44757c0af6F9eC3b93da8976c150A" },
     { symbol: "ezETH", name: "Renzo Restaked ETH", decimals: 18, kind: "other", address: "0x2416092f143378750bb29b79eD961ab195CcEea5" },
     { symbol: "sUSDC", name: "Spark USDC Vault", decimals: 18, kind: "other", address: "0x3128a0F7f0ea68E7B7c9B00AFa7E41045828e858" },
+    { symbol: "stataBasUSDC", name: "Static Aave Base USDC", decimals: 6, kind: "other", address: "0x4EA71A20e655794051D1eE8b6e4A3269B13ccaCc" },
     { symbol: "sUSDS", name: "Savings USDS", decimals: 18, kind: "other", address: "0x5875eEE11Cf8398102FdAd704C9E96607675467a" },
     { symbol: "USDS", name: "USDS Stablecoin", decimals: 18, kind: "other", address: "0x820C137fa70C8691f0e44Dc420a5e53c168921Dc" },
     { symbol: "USDbC", name: "USD Base Coin (Bridged)", decimals: 6, kind: "other", address: "0xd9aAEc86B65D86f6A7B5B1b0c42FFA531710b6CA" },
